@@ -1,6 +1,6 @@
 [project]
 name = "dokku-api"
-version = "1.3.12"
+version = "1.3.13"
 description = "A REST API for managing applications and resources on a Dokku platform."
 authors = [
     {name = "Jean Loui Bernard Silva de Jesus", email = "contact@jeanloui.dev"}
@@ -71,7 +71,7 @@ dokku-api = "dokku_api.cli:main"
 
 [tool.poetry]
 name = "dokku-api"
-version = "1.3.12"
+version = "1.3.13"
 description = "A REST API for managing applications and resources on a Dokku platform."
 authors = ["Jean Loui Bernard Silva de Jesus <contact@jeanloui.dev>"]
 readme = "README.md"
