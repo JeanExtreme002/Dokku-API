@@ -3,7 +3,7 @@ name = "dokku-api"
 version = "1.3.12"
 description = "A REST API for managing applications and resources on a Dokku platform."
 authors = [
-    {name = "JeanExtreme002", email = "jeanextreme002@gmail.com"}
+    {name = "Jean Loui Bernard Silva de Jesus", email = "contact@jeanloui.dev"}
 ]
 readme = "README.md"
 license = {text = "MIT"}
@@ -73,7 +73,7 @@ dokku-api = "dokku_api.cli:main"
 name = "dokku-api"
 version = "1.3.12"
 description = "A REST API for managing applications and resources on a Dokku platform."
-authors = ["JeanExtreme002 <jeanextreme002@gmail.com>"]
+authors = ["Jean Loui Bernard Silva de Jesus <contact@jeanloui.dev>"]
 readme = "README.md"
 license = "MIT"
 
