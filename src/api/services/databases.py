@@ -389,14 +389,12 @@ class DatabaseService(ABC):
                 detail="Database does not exist",
             )
 
-        success, message = await run_command(
-            f"{plugin_name}:logs {database_name} --num {n_lines}"
-        )
+        success, message = await run_command(f"{plugin_name}:logs {database_name}")
 
         if not success:
             return False, None
 
-        return True, message
+        return True, "\n".join(message.splitlines()[-n_lines:])
 
     @staticmethod
     async def start_database(
